@@ -61,7 +61,7 @@ settings:
   - 1: [null, null, null, Micro, Law]
     2: [Phys, Phys, PE, Ons]
     3: [Math, Tech, Hist, null]
-    4: [Law, Tech, Tech, Prog, null] # 03.12.2026: 1-ша пара Law замість null, 2-га пара Tech замість Hist, 3-тя пара Tech замість UkrLit, 4-та пара Prog замість UkrLang (оригінал: [null, Hist, UkrLit, UkrLang, null])
+    4: [null, Hist, UkrLit, UkrLang, null]
     5: [Eng, Arch, Prog, Prog]
   saturday_schedule:
     12.09.2026:
